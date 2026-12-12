@@ -1,3 +1,4 @@
+---
 controllers:
   main:
     containers:
@@ -19,7 +20,7 @@ controllers:
           tag: "v3.4.2"
 immich:
   metrics:
-    enabled: true
+    enabled: false
   persistence:
     library:
       existingClaim: immich-photos-pvc
