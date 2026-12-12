@@ -9,12 +9,6 @@ helmCharts:
     repo: https://bjw-s-labs.github.io/helm-charts
     version: 5.4.0
     valuesFile: values.yaml
-  - name: app-template
-    releaseName: garage-webui
-    namespace: garage
-    repo: https://bjw-s-labs.github.io/helm-charts
-    version: 5.4.0
-    valuesFile: webui-values.yaml
 resources:
   - ns.yaml
   - externalsecret.yaml

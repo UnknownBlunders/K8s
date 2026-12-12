@@ -1,10 +1,11 @@
+---
 controllers:
   garage:
     containers:
       garage-container:
         image:
           repository: dxflrs/garage
-          tag: v2.5.0
+          tag: v2.6.0
         env:
           TZ: America/Chicago
         envFrom:
