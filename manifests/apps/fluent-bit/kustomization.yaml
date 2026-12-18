@@ -7,7 +7,7 @@ helmCharts:
     releaseName: fluent-bit
     namespace: fluentbit
     repo: oci://ghcr.io/fluent/helm-charts
-    version: "1.2.0"
+    version: "1.2.1"
     valuesFile: values.yaml
 resources:
   - ns.yaml
