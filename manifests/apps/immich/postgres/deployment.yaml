@@ -47,6 +47,8 @@ spec:
               value: '--data-checksums'
             - name: DB_STORAGE_TYPE
               value: 'HDD'
+            - name: IGNORE_DATABASE_FSTYPE
+              value: true
           volumeMounts:
             - name: immich-pg-pvc
               mountPath: /var/lib/postgresql/data
