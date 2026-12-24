@@ -31,7 +31,6 @@ resources:
   requests:
     cpu: 100m
     memory: 50Mi
-
-# minecraftRouter:
-#   watchAllNamespaces: false
-#   #watchNamespace: "minecraft"
+minecraftRouter:
+  watchAllNamespaces: false
+  watchNamespace: "mc-test"

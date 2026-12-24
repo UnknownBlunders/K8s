@@ -3,7 +3,7 @@ apiVersion: kustomize.config.k8s.io/v1beta1
 kind: Kustomization
 namespace: minecraft
 resources:
-  - local-ns-test.yaml
+  - remote-ns-test.yaml
   # helmCharts:
   #   - name: mc-router
   #     releaseName: mc-router
