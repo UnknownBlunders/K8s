@@ -1,6 +1,0 @@
----
-serviceAnnotations:
-  mc-router.itzg.me/externalServerName: main.kmc.blunders.me,main.mc.blunders.me,mc.thisdick.org,thisdick.org,minecraft.thisdick.org
-minecraftServer:
-  # This must be overridden, since we can't accept this for the user.
-  eula: "TRUE"
