@@ -1,3 +1,4 @@
+---
 # -- If this chart is used in "Argocd" with "releaseName" field then
 # VMServiceScrapes couldn't select the proper services.
 # For correct working need set value 'argocdReleaseOverride=$ARGOCD_APP_NAME'
@@ -237,25 +238,6 @@ kubeControllerManager:
           scheme: https
           tlsConfig:
             insecureSkipVerify: true
-# Component scraping coreDns. Use either this or kubeDns
-coreDns:
-  # -- Enabled CoreDNS metrics scraping
-  enabled: true
-  service:
-    enabled: false
-  vmScrape:
-    spec:
-      endpoints:
-        - bearerTokenFile: /var/run/secrets/kubernetes.io/serviceaccount/token
-          port: metrics
-      jobLabel: jobLabel
-      namespaceSelector:
-        matchNames:
-          - kube-system
-      selector:
-        matchLabels:
-          k8s-app: kube-dns
-          kubernetes.io/name: CoreDNS
 # Component scraping etcd
 kubeEtcd:
   # -- Enabled KubeETCD metrics scraping
